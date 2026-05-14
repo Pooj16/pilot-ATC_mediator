@@ -1,0 +1,4 @@
+project_id = "dimkgbdwkubmvwituavq"
+
+[functions.manage-alert]
+verify_jwt = false
